@@ -13,6 +13,20 @@ A Windows desktop overlay for NVIDIA GPU activity and optional Ollama model info
 - The expanded view reports loaded Ollama models and GPU processes separately. On Windows, process memory comes from the operating system's GPU Process Memory counters for the selected NVIDIA adapter. If Windows counters are unavailable, the HUD falls back to NVIDIA's compute-process information and labels missing values as unavailable.
 - Per-process dedicated VRAM values can include allocations shared between processes, so adding the rows can exceed the total VRAM in use. Windows may withhold process names or counter data, and the HUD does not guess when it cannot identify the selected adapter.
 
+## Screenshots
+
+### Mini mode
+
+![GPU Activity Monitor in compact mini mode](Mini%20mode%20-%20compact.png)
+
+### Mini mode on hover
+
+![GPU Activity Monitor mini mode with window controls visible](Mini%20mode%20-%20hover%20state.png)
+
+### Expanded mode - Toggle to mini mode with the minimize button.
+
+![GPU Activity Monitor showing GPU usage, VRAM, and active processes](Expanded%20mode.png)
+
 ## Requirements
 
 - Windows, an NVIDIA GPU and a working NVIDIA driver providing `nvidia-smi` on `PATH`.
