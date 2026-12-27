@@ -1,0 +1,11 @@
+This software is free to use under MITNC 1.1. It's a small Python program turned into a Windows app with PyInstaller and Inno Setup. See the README file or GitHub if you want to. Everything is there.
+
+By installing or running it, you agree it comes AS-IS, with zero warranties of any kind (express or implied). No promises it works, won't brick your day, or won't do something weird. I tested it on my laptop and didn't see smoke.
+
+If you got this from the original source, you can assume a 99% guarantee of no crypto miners, 1% guarantee to be free of Bonzi Buddy. That's a joke for any lawyers reading.
+
+To the fullest extent permitted by law, you take responsibility and assume the risk for using it, and the author has no liability for damages or issues. Don't sue me, don't send angry, sad, or threatening messages, and don't cry about it if something breaks.
+
+If you don't like those terms, click Cancel and delete it.
+
+The full MITNC 1.1 license follows and governs if this introduction differs from it. Third-party components have their own licenses, included with the app.
