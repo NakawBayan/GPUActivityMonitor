@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+installer_out/
+gpu_hud_error.log
+setup_license.txt
+*.spec.bak
