@@ -3,8 +3,7 @@
 A Windows desktop overlay for NVIDIA GPU activity and optional Ollama model information.
 
 > **Beta release:** This is my first project shared on GitHub. It works on my
-> laptop, but your setup may be different. If you find a problem or have a
-> suggestion, please open an issue. Thanks for your patience and for trying it!
+> laptop, but your setup may be different.  Contributions, suggestions, and bug reports are welcome. Thanks for your patience and for trying it!
 
 ## Features
 
